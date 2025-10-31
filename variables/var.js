@@ -1,4 +1,4 @@
-// variables declared with let are global scoped or function scoped
+// variables declared with var are global scoped or function scoped
 // variables and their data can be accesed outside the block the block they were declared in
 // default undefined
 
@@ -107,11 +107,11 @@ console.log('zaraMadam', zaraMadam);
 // {
 //   console.log('zaraMadam 1', zaraMadam);
 //   // console.log('zaraMadam 1', zaraMadam());
-  
+
 //   var zaraMadam = 'is reading an article';
 //   console.log('zaraMadam 2', zaraMadam);
 //   // console.log('zaraMadam 2', zaraMadam());
-  
+
 //   function zaraMadam() {
 //     return 'is reading an article inside a redeclared function';
 //   }
